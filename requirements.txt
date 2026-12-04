@@ -1,0 +1,5 @@
+pillow==13.0.0
+playwright==1.65.3
+pystray==0.19.5
+python-dotenv==1.2.4
+requests==2.34.2

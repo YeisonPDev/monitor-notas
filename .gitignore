@@ -1,0 +1,31 @@
+# ── Credenciales y configuración local ─────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Datos personales generados al ejecutar ────────────────────
+notas.json
+estado.json
+monitor.log
+monitor.log.*
+*.log
+.monitor.lock
+*.tmp
+
+# ── Capturas, trazas de error y scripts de exploración ────────
+debug/
+*.png
+*.jpg
+*.html
+
+# ── Entorno de Python ──────────────────────────────────────────
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ── Varios ─────────────────────────────────────────────────────
+*.lnk
+.vscode/
+.idea/
+Thumbs.db
